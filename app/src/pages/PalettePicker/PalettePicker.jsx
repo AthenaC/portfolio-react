@@ -1,5 +1,5 @@
 import palettePreview from "../../assets/palette-picker/palette-preview.png";
-import paletteTechStack from "../../constants/techStack";
+import { paletteTechStack, techStack } from "../../constants/techStack";
 
 export default function PalettePicker() {
   return (
@@ -32,10 +32,9 @@ export default function PalettePicker() {
 
       <div className="palette-picker-techstack">
         <h2>Tech Stack</h2>
-        {Object.entries(paletteTechStack).map(([name, src]) => (
-          <div key={name} className="tech-stack-item">
-            <img src={src} alt={name} />
-            <span>{name}</span>
+        {paletteTechStack.map((tech) => (
+          <div key={tech} className="tech-stack-item">
+            <img src={techStack[tech].src} alt={tech} />
           </div>
         ))}
       </div>

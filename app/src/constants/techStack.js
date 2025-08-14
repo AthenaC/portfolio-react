@@ -6,23 +6,39 @@ import HTML from "../assets/tech-stack/HTML5.png";
 import CSS from "../assets/tech-stack/CSS3.png";
 import JavaScript from "../assets/tech-stack/JavaScript.png";
 
-const huddleTechStack = {
-  PostgresSQL,
-  Express,
-  React,
-  NodeJS,
-};
+export const huddleTechStack = ["PostgresSQL", "Express", "React", "NodeJS"];
 
-const paletteTechStack = {
-  HTML,
-  CSS,
-  JavaScript,
-};
+export const paletteTechStack = ["HTML", "CSS", "JavaScript"];
 
-const weatherTechStack = {
-  HTML,
-  CSS,
-  JavaScript,
-};
+export const weatherTechStack = ["HTML", "CSS", "JavaScript"];
 
-export default { huddleTechStack, paletteTechStack, weatherTechStack };
+export const techStack = {
+  PostgresSQL: {
+    name: "PostgresSQL",
+    src: PostgresSQL,
+  },
+  Express: {
+    name: "Express",
+    src: Express,
+  },
+  React: {
+    name: "React",
+    src: React,
+  },
+  NodeJS: {
+    name: "NodeJS",
+    src: NodeJS,
+  },
+  HTML: {
+    name: "HTML",
+    src: HTML,
+  },
+  CSS: {
+    name: "CSS",
+    src: CSS,
+  },
+  JavaScript: {
+    name: "JavaScript",
+    src: JavaScript,
+  },
+};

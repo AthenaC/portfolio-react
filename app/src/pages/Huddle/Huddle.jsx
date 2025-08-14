@@ -1,7 +1,7 @@
 import huddlePreview from "../../assets/huddle/huddle-preview.png";
 import huddleWireframe from "../../assets/huddle/huddle-wireframe.png";
 import huddleErd from "../../assets/huddle/huddle-erd.png";
-import huddleTechStack from "../../constants/techStack";
+import { huddleTechStack, techStack } from "../../constants/techStack";
 
 export default function Huddle() {
   return (
@@ -38,10 +38,9 @@ export default function Huddle() {
 
       <div className="huddle-techstack">
         <h2>Tech Stack</h2>
-        {Object.entries(huddleTechStack).map(([name, src]) => (
-          <div key={name} className="tech-stack-item">
-            <img src={src} alt={name} />
-            <span>{name}</span>
+        {huddleTechStack.map((tech) => (
+          <div key={tech} className="tech-stack-item">
+            <img src={techStack[tech].src} alt={tech} />
           </div>
         ))}
       </div>

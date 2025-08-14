@@ -1,5 +1,5 @@
 import weatherPreview from "../../assets/weather/weather-preview.png";
-import weatherTechStack from "../../constants/techStack";
+import { weatherTechStack, techStack } from "../../constants/techStack";
 
 export default function Weather() {
   return (
@@ -39,10 +39,9 @@ export default function Weather() {
 
       <div className="weather-techstack">
         <h2>Tech Stack</h2>
-        {Object.entries(weatherTechStack).map(([name, src]) => (
-          <div key={name} className="tech-stack-item">
-            <img src={src} alt={name} />
-            <span>{name}</span>
+        {weatherTechStack.map((tech) => (
+          <div key={tech} className="tech-stack-item">
+            <img src={techStack[tech].src} alt={tech} />
           </div>
         ))}
       </div>
